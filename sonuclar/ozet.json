@@ -1,0 +1,86 @@
+{
+  "seed": 12,
+  "epoch": 300,
+  "deneyler": [
+    {
+      "tablo": "Tablo1_aktivasyon",
+      "degisen": "akt",
+      "en_iyi": "Hiperbolik Tanjant",
+      "sabit_ayar": {
+        "lr": "0.1",
+        "opt": "SGD",
+        "dagilim": "normal",
+        "katman": "1",
+        "noron": "2"
+      }
+    },
+    {
+      "tablo": "Tablo2_ogrenme_orani",
+      "degisen": "lr",
+      "en_iyi": "0.1",
+      "sabit_ayar": {
+        "akt": "Hiperbolik Tanjant",
+        "opt": "SGD",
+        "dagilim": "normal",
+        "katman": "1",
+        "noron": "2"
+      }
+    },
+    {
+      "tablo": "Tablo3_optimizer",
+      "degisen": "opt",
+      "en_iyi": "ADAM",
+      "sabit_ayar": {
+        "akt": "Hiperbolik Tanjant",
+        "lr": "0.1",
+        "dagilim": "normal",
+        "katman": "1",
+        "noron": "2"
+      }
+    },
+    {
+      "tablo": "Tablo4_dagilim",
+      "degisen": "dagilim",
+      "en_iyi": "uniform",
+      "sabit_ayar": {
+        "akt": "Hiperbolik Tanjant",
+        "lr": "0.1",
+        "opt": "ADAM",
+        "katman": "1",
+        "noron": "2"
+      }
+    },
+    {
+      "tablo": "Tablo5_gizli_katman",
+      "degisen": "katman",
+      "en_iyi": "1",
+      "sabit_ayar": {
+        "akt": "Hiperbolik Tanjant",
+        "lr": "0.1",
+        "opt": "ADAM",
+        "dagilim": "uniform",
+        "noron": "2"
+      }
+    },
+    {
+      "tablo": "Tablo6_noron",
+      "degisen": "noron",
+      "en_iyi": "2",
+      "sabit_ayar": {
+        "akt": "Hiperbolik Tanjant",
+        "lr": "0.1",
+        "opt": "ADAM",
+        "dagilim": "uniform",
+        "katman": "1"
+      }
+    }
+  ],
+  "nihai_ayar": {
+    "akt": "Hiperbolik Tanjant",
+    "lr": "0.1",
+    "opt": "ADAM",
+    "dagilim": "uniform",
+    "katman": "1",
+    "noron": "2"
+  }
+}
